@@ -17,3 +17,6 @@ A cheaper version of the V8, with an AMD Ryzen Embedded V1202B. Its Passmark sco
 These boards can't be directly compared to x86 boards, so I'll use Geekbench for them. Geekbench v5 gives the Ryzen 5 1600X a score of roughly 5000, while Passmark gives it 13203, so I'll treat 1 Geekbench v5 point as 2.64 Passmark points.
 ### Odroid N2
 A $80 board with a huge passive heat-sink that keeps it down to 73 degrees at full power in a 35 degree C room. It's cheap, it's quiet (useful on a headset) and has 4 GB of RAM, which should be enough for basic stuff. It's hard to compare its performance to the x86 options. It's 90x90x17 mm. It gets a geekbench v5 score of 990, which would be equivalent to 2614 on Passmark, making it a fair bit slower than the Udoo Bolt V3. It's still reasonable for the price and size, though.
+
+### ROCKPro64
+Another $80 board (if you go with 4GB), that's slightly slower than the N2 according to [this review](https://androidpctv.com/comparative-amlogic-s922x/) where the s922x is the N2 and the rk3399 is the ROCKPro64. It is somewhat longer and thicker but narrower, at 133x80x19 mm.
