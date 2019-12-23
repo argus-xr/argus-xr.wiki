@@ -4,6 +4,7 @@ IMU: MPU-6050 or LSM6DS3, $2 each
 Power: 3.3V boost converter, $1 each + 1 or 2 AA batteries, not included
 
 Basic: 4x cam ($20) + 3x IMU ($6) + 2x power ($2) = $28
+
 FBT: 3x cam ($15) + 3x IMU ($6) + 3x power ($3) = $24 extra
 
 ## Display:
