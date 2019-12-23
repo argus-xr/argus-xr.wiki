@@ -1,0 +1,14 @@
+# Reason for this page
+The VR kit will likely be a lot better (reprojection and basic untethered apps) and more convenient (central point for controllers to connect to) if the headset contains a fairly powerful SBC. We still have to decide what SBC to aim for. Note that people who mainly care for tethered use can probably go with cheaper, less powerful devices.
+
+# Options:
+Our main choice is simple: x86/x64, ARM or "Other" (RISC-V?).
+The benefit of x86/x64 is that it allows regular games to run and is basically a PC in every sense, though it will likely need to run Linux for efficiency.
+The benefit of ARM is that it could possibly run some form of Android and maybe play Quest games, though actually getting those games on it in official ways might be tricky until we're established.
+
+## x86/x64 options
+### Udoo Bolt V8
+This is what Atmos planned to use. I's pretty huge (12x12 cm) and doesn't come with any RAM built in, but this also means the RAM can be extended to whatever amount you want. We can probably make it fit, though the headset will be huge, and this thing costs $418. Since one of the draws of open-source projects is often price, we might want to find something cheaper. It has an AMD Ryzen Embedded V1605B, with a Passmark score of 7124, coming close to a modern midrange CPU. Pretty beastly for something this size. The graphics unit is a Vega 8, with a Passmark score of 1737. A GTX 1060, for comparison, scores 9096. This board won't be doing any serious gaming, though it could run games that are tailor-made for it. That sort of game would often be found on the Quest, built for Android.
+
+### Udoo Bolt V3
+A cheaper version of the V8, with an AMD Ryzen Embedded V1202B. Its Passmark score is 4447, making it about half as fast as a modern midrange CPU. The graphics unit is a Vega 3, with a Passmark score of 1065.
