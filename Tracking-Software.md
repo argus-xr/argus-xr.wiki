@@ -10,5 +10,8 @@
 * How much SBC processing power is needed for SLAM?
 * How would SLAM scale to multiple processors?
 
+## APIs
+* [ESP32-Cam repository](https://github.com/espressif/esp32-camera)
+
 
 ## Research Papers
