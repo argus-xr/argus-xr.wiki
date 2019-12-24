@@ -5,6 +5,6 @@ Dekker3D: decade of 3D modelling in Blender, some Fusion 360 and OpenSCAD, built
 
 technobaboo (Nova): 3D modeling in Fusion 360, experience in Unity and with Qt/C++, 3D printing experience, some PCB design, software developer working on Stardust (possible compositor for this headset)
 
-Turtle1331: math, tracking software, sensor fusion
+Turtle1331: solid mathematical background, experience in Python and Lua, some experience in C++ and Java, familiarity with GLSL fragment shaders and raytracing/raymarching, recent work in Three.js and A-Frame
 
 Sorixelle: ...
