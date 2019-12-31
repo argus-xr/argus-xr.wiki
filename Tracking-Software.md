@@ -21,3 +21,5 @@
 
 
 ## Research Papers
+[Direct semi-dense SLAM for rolling shutter cameras](https://ieeexplore.ieee.org/document/7487263)
+[Direct Sparse Odometry with Rolling Shutter](https://eccv2018.org/openaccess/content_ECCV_2018/papers/David_Schubert_Direct_Sparse_Odometry_ECCV_2018_paper.pdf)
