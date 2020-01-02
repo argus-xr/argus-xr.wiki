@@ -18,6 +18,7 @@
 * [ORB_SLAM2](https://github.com/raulmur/ORB_SLAM2) [(ROS)](https://github.com/appliedAI-Initiative/orb_slam_2_ros)
 * [LSD-SLAM](https://github.com/tum-vision/lsd_slam) [(rolling shutter)](https://github.com/FirefoxMetzger/lsd_slam) [(rolling shutter 2)](https://github.com/jaehak/rrd_slam)
 * [DSO](https://github.com/JakobEngel/dso) [(ROS)](https://github.com/JakobEngel/dso_ros)
+* [rpavlik’s Kalman filter framework](https://github.com/rpavlik/UVBI-and-KalmanFramework-Standalone)
 
 
 ## Research Papers
@@ -25,3 +26,4 @@
 * [Bags of Binary Words for Fast Place Recognition in Image Sequences](http://doriangalvez.com/papers/GalvezTRO12.pdf)
 * [Direct semi-dense SLAM for rolling shutter cameras](https://ieeexplore.ieee.org/document/7487263)
 * [Direct Sparse Odometry with Rolling Shutter](https://eccv2018.org/openaccess/content_ECCV_2018/papers/David_Schubert_Direct_Sparse_Odometry_ECCV_2018_paper.pdf)
+* [Visual-Inertial Monocular SLAM with Map Reuse](https://arxiv.org/abs/1610.05949)
