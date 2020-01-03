@@ -15,7 +15,7 @@
 
 ## Existing Software
 * [OpenVSLAM](https://github.com/xdspacelab/openvslam) [(docs)](https://openvslam.readthedocs.io/) [(ROS)](https://openvslam.readthedocs.io/en/master/ros_package.html)
-* [ORB_SLAM2](https://github.com/raulmur/ORB_SLAM2) [(ROS)](https://github.com/appliedAI-Initiative/orb_slam_2_ros)
+* [ORB_SLAM2](https://github.com/raulmur/ORB_SLAM2) [(ROS)](https://github.com/appliedAI-Initiative/orb_slam_2_ros) [(CUDA optimized)]](https://github.com/yunchih/ORB-SLAM2-GPU2016-final)
 * [LSD-SLAM](https://github.com/tum-vision/lsd_slam) [(rolling shutter)](https://github.com/FirefoxMetzger/lsd_slam) [(rolling shutter 2)](https://github.com/jaehak/rrd_slam)
 * [DSO](https://github.com/JakobEngel/dso) [(ROS)](https://github.com/JakobEngel/dso_ros)
 * [rpavlik’s Kalman filter framework](https://github.com/rpavlik/UVBI-and-KalmanFramework-Standalone)
