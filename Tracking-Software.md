@@ -30,3 +30,4 @@
 
 ## Miscellaneous
 * FreeIMU hardware and software project [(original blog)](http://www.varesano.net/projects/hardware/FreeIMU) [(code)](https://github.com/Fabio-Varesano-Association/freeimu) [(modified version)](https://github.com/mjs513/FreeIMU-Updates)
+* [Wearnotch (commercial motion tracking product)
