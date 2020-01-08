@@ -26,6 +26,7 @@
 * [Bags of Binary Words for Fast Place Recognition in Image Sequences](http://doriangalvez.com/papers/GalvezTRO12.pdf)
 * [Direct semi-dense SLAM for rolling shutter cameras](https://ieeexplore.ieee.org/document/7487263)
 * [Direct Sparse Odometry with Rolling Shutter](https://eccv2018.org/openaccess/content_ECCV_2018/papers/David_Schubert_Direct_Sparse_Odometry_ECCV_2018_paper.pdf)
+* [Rolling-Shutter Modelling for Direct Visual-Inertial Odometry](https://arxiv.org/pdf/1911.01015.pdf)
 * [Visual-Inertial Monocular SLAM with Map Reuse](https://arxiv.org/abs/1610.05949)
 
 ## Miscellaneous
