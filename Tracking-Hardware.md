@@ -23,7 +23,7 @@
 ## Product links
 * [ESP32-Cam](https://www.aliexpress.com/item/33002112079.html?spm=a2g0s.9042311.0.0.44904c4dNOZ3Zs) (wireless camera module)
 * [LSM6DS3](https://www.ebay.com/itm/IIC-SPI-LSM6DS3-3-Axis-Gyroscope-Accelerometer-6-Axis-Sensor-Transfer-Module/222703557064?hash=item33da2a99c8:g:dYQAAOSwEEBZ-2DI) (IMU)
-* [3.3V Step Up Boost Power Module](https://www.aliexpress.com/item/33039342249.html?spm=a2g0s.9042311.0.0.44904c4dNOZ3Zs)
+* [5V boost converter](https://www.aliexpress.com/item/33039342249.html?spm=a2g0o.productlist.0.0.4a3f12002nhPxl&algo_pvid=6d731e05-53c1-42ba-bd9a-07990ca55953&algo_expid=6d731e05-53c1-42ba-bd9a-07990ca55953-0&btsid=2b3f6a0a-45b6-4981-ac8a-8786ca29ab70&ws_ab_test=searchweb0_0,searchweb201602_9,searchweb201603_55)
 * [MPU-6050](https://www.aliexpress.com/item/2035926647.html?spm=a2g0o.productlist.0.0.67cf6b43uGotAs&algo_pvid=4fc494a2-ff27-4f18-8fc2-5021cc8ae1e2&algo_expid=4fc494a2-ff27-4f18-8fc2-5021cc8ae1e2-5&btsid=49702823-e82e-4e6b-819c-aeaf961ebd58&ws_ab_test=searchweb0_0,searchweb201602_9,searchweb201603_55) (6 DoF IMU)
 * [MPU-9255](https://www.ebay.com/itm/1PCS-MPU-9255-Sensor-Module-Three-axis-Gyroscope-Accelerometer-Magnetic-Field/201538109158?epid=930743301&hash=item2eec9b7ee6%3Ag%3AOMgAAOSwZ8ZW4CXZ&LH_BIN=1) (9 DoF IMU)
 * [OV2640](https://www.aliexpress.com/item/33031337686.html?spm=a2g0o.productlist.0.0.78c279a7RA5l7P&algo_pvid=7b912c3f-91b4-4fdd-a677-3dbb5a973e37&algo_expid=7b912c3f-91b4-4fdd-a677-3dbb5a973e37-0&btsid=4cfa495b-30a8-4e89-a515-e6db519392a4&ws_ab_test=searchweb0_0,searchweb201602_9,searchweb201603_55) (binocular camera)
