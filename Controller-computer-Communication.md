@@ -1,0 +1,5 @@
+My thought on connecting the controllers to the main computer is this: main computer (MC) has a USB wireless adapter running as an access point with hidden SSID that the controllers know of and connect to. MC runs a program that acts as a server that the controllers can connect to as clients. When a controller connects to this server, it tells the server what kind of controller it is (left/right hand, body tracking, etc) and a GUID/UUID to remember it in case you've got two right-hand controllers active at the same time.
+If using UDP, the server gives the controller a session ID that's shorter, to save some bandwidth.
+The controller can then start sending video, IMU and input data, and receiving rumble data.
+The server and clients could find one another using lan broadcasts (multicast? Not sure, never used it before, but it's commonly used in games)
+The wireless network that the controllers connect to could be separate from any internet-connected networks. Only necessary if running more than one such setup on a single LAN.
