@@ -22,6 +22,7 @@
 
 ## Product links
 * [ESP32-Cam](https://www.aliexpress.com/item/33002112079.html?spm=a2g0s.9042311.0.0.44904c4dNOZ3Zs) (wireless camera module)
+* [Heat sinks](https://www.aliexpress.com/item/4000156247060.html?spm=a2g0o.productlist.0.0.18a27fddaM3HUm&algo_pvid=d3befa38-048b-4a54-83e2-1ebdb848ea48&algo_expid=d3befa38-048b-4a54-83e2-1ebdb848ea48-5&btsid=3bbcf376-0e3d-4256-9b00-bf93360738be&ws_ab_test=searchweb0_0,searchweb201602_9,searchweb201603_55) (the ESP32-S on the ESP32-Cam gets hot)
 * [LSM6DS3](https://www.ebay.com/itm/IIC-SPI-LSM6DS3-3-Axis-Gyroscope-Accelerometer-6-Axis-Sensor-Transfer-Module/222703557064?hash=item33da2a99c8:g:dYQAAOSwEEBZ-2DI) (IMU)
 * [5V boost converter](https://www.aliexpress.com/item/33039342249.html?spm=a2g0o.productlist.0.0.4a3f12002nhPxl&algo_pvid=6d731e05-53c1-42ba-bd9a-07990ca55953&algo_expid=6d731e05-53c1-42ba-bd9a-07990ca55953-0&btsid=2b3f6a0a-45b6-4981-ac8a-8786ca29ab70&ws_ab_test=searchweb0_0,searchweb201602_9,searchweb201603_55)
 * [MPU-6050](https://www.aliexpress.com/item/2035926647.html?spm=a2g0o.productlist.0.0.67cf6b43uGotAs&algo_pvid=4fc494a2-ff27-4f18-8fc2-5021cc8ae1e2&algo_expid=4fc494a2-ff27-4f18-8fc2-5021cc8ae1e2-5&btsid=49702823-e82e-4e6b-819c-aeaf961ebd58&ws_ab_test=searchweb0_0,searchweb201602_9,searchweb201603_55) (6 DoF IMU)
