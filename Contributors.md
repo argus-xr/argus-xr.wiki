@@ -7,4 +7,4 @@ technobaboo (Nova): 3D modeling in Fusion 360, experience in Unity and with Qt/C
 
 Turtle1331: solid mathematical background, experience in Python and Lua, some experience in C++ and Java, familiarity with GLSL fragment shaders and raytracing/raymarching, recent work in Three.js and A-Frame
 
-Sorixelle: ...
+Sorixelle: Solid development experience in languages such as Java, C, and Go, some experience working with embedded hardware, interested in PCB design/layout and CAD
