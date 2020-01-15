@@ -1,5 +1,5 @@
 # Member Skillsets/Interests
-neverix: ...
+neverix: a lot of experience with 3D modelling, Unity, Web dev (TypeScript), Python and GLSL (Shadertoy). Some experience with Go, Rust and C.
 
 Dekker3D: decade of 3D modelling in Blender, some Fusion 360 and OpenSCAD, built and used a RepRap 3D printer, designed some bits and bobs for the printer and other things around the house. Adequate with C# and Java, not quite as fluent in C++, LUA and Python. Did some basic PCB design.
 
