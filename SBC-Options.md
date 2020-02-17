@@ -20,3 +20,6 @@ A $80 board with a huge passive heat-sink that keeps it down to 73 degrees at fu
 
 ### ROCKPro64
 Another $80 board (if you go with 4GB), that's slightly slower than the N2 according to [this review](https://androidpctv.com/comparative-amlogic-s922x/) where the s922x is the N2 and the rk3399 is the ROCKPro64. It is somewhat longer and thicker but narrower, at 133x80x19 mm.
+
+### HardRock64
+Announced at FOSDEM 2020, the HardRock64 looks to be basically a ROCKPro64 scaled down to the size of a Raspberry Pi. The specs will likely be identical to the ROCKPro64 as a result. Currently, Pine64 is looking at ~$55 for the 4GB model, and have a tentative release date of April 2020. They have noted that it will likely run hot, and that a heatsink is "pretty much mandatory", however. [More information on their announcement blog post](https://www.pine64.org/2020/02/03/fosdem-2020-and-hardware-announcements/).
