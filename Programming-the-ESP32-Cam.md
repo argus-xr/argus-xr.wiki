@@ -10,7 +10,7 @@ Remaining steps depend on your programming method.
 ### Libraries
 ESP32 development primarily uses two libraries: 
 1. **ESP-IDF (IoT Development Framework)**: the native API and official development framework for ESP32 ([Docs](https://docs.espressif.com/projects/esp-idf/en/latest/esp32)) ([Source](https://github.com/espressif/esp-idf))
-2. **Arduino core for ESP32**: an implementation of Arduino APIs for ESP32, allowing cross-platform development ([Docs](https://www.arduino.cc/en/Reference/Libraries)) ([Source](https://github.com/espressif/arduino-esp32))
+2. **Arduino core for ESP32**: an implementation of Arduino APIs for ESP32, allowing cross-platform development ([Docs](https://www.arduino.cc/en/Reference/Libraries)) ([Docs 2](https://arduino-esp8266.readthedocs.io/en/latest/index.html)) ([Source](https://github.com/espressif/arduino-esp32))
 
 * Advantages of using ESP-IDF: native, fast
 * Advantages of using Arduino Core: same API as Arduino, can write cross-platform code
