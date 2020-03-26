@@ -14,3 +14,5 @@ ESP32 development primarily uses two libraries:
 
 * Advantages of using ESP-IDF: native, fast
 * Advantages of using Arduino Core: same API as Arduino, can write cross-platform code
+
+Reference: https://www.esp32.com/viewtopic.php?t=5669#p24664
